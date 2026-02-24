@@ -1,0 +1,21 @@
+Nano should be easier to write on.
+
+The simple Framework is this:
+
+1. Use all known commands +options for git maneuvers
+2. Commit changes to the GitHub repository and then use "gh" commands +options
+
+
+
+As for the files that will be added to the GitHub repository:
+
+1. The two first plan files
+2. Python code that will go over all coding principles, debugging principles, and exception handling.
+
+
+
+As for the data, functions, and info that will be managed in the code:
+
+1. Apply the principles for each pdf you learn into separate .py files
+2. Commit the changes with a different message every time you finish one file
+3. Learn one thing at a time. First practice: Good coding practices, then exception handling and then debuggers.
